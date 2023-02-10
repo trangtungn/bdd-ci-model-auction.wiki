@@ -1,4 +1,4 @@
-# TDD?
+# TDD
 
    - [Test Driven Development](https://semaphoreci.com/blog/test-driven-development)
    - Test-First Programming
@@ -9,7 +9,7 @@
 
    - [Mocking technique](https://semaphoreci.com/community/tutorials/mocking-with-rspec-doubles-and-expectations)
 
-# BDD?
+# BDD
 
    - [Behavior-Driven Development](https://semaphoreci.com/community/tutorials/behavior-driven-development)
    - is a software development process which is about minimizing feedback loop
@@ -19,7 +19,7 @@
 
      ![BDD](https://github.com/trangtungn/bdd-ci-model-auction/blob/main/public/images/bdd.jpeg)
 
-# Testing Frameworks?
+# Testing Frameworks
 
    A. [**Capybara**](https://semaphoreci.com/community/tutorials/integration-testing-ruby-on-rails-with-minitest-and-capybara#what-is-integration-testing): for writing integration tests.
       - an acceptance test framework for webapp.
