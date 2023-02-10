@@ -5,7 +5,7 @@
    - allows **short feedback loops** where developers write just the right amount of code and design to make the software work
 
 
-     ![TDD](public/images/tdd.jpeg)
+     ![TDD](https://github.com/trangtungn/bdd-ci-model-auction/blob/main/public/images/tdd.jpeg)
 
    - [Mocking technique](https://semaphoreci.com/community/tutorials/mocking-with-rspec-doubles-and-expectations)
 
@@ -17,4 +17,4 @@
    - what, not how: We think about what the system does, rather than how it does it.
    - is not UI testing.
 
-     ![BDD](public/images/bdd.jpeg)
+     ![BDD](https://github.com/trangtungn/bdd-ci-model-auction/blob/main/public/images/bdd.jpeg)
