@@ -19,7 +19,7 @@
 
      ![BDD](https://github.com/trangtungn/bdd-ci-model-auction/blob/main/public/images/bdd.jpeg)
 
-# Testing Frameworks:
+# Testing Frameworks?
 
    A. [**Capybara**](https://semaphoreci.com/community/tutorials/integration-testing-ruby-on-rails-with-minitest-and-capybara#what-is-integration-testing): for writing integration tests.
       - an acceptance test framework for webapp.
